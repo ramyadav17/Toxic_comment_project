@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets (ignore ALL csv files)
+data/*.csv
+
+# GloVe embeddings
+data/glove.6B/
+
+# Processed data (very large files)
+data/processed/
+
+# Models (large)
+models/*.keras
+models/*.pt
+
+# OS files
+.DS_Store
